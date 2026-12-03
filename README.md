@@ -1,85 +1,142 @@
+
 # EVORA
 ### One connected system for safety, care, and family support.
-
-
----
-
-## Team Members
-- **Team Leader: Jana Mohamed Mohamed Rashed**
-- **Roaa Omar Abdelmageed Abdelmageed**
-- **Farah Hafni Kamal Sorour**
-- **Rodyna Bassem Abdelazim Mohamed**
-- **Yara Mahmoud Taha Mohamed**
-
----
-
-## Instructor
-**AhmedAboZyada**
 
 ---
 
 ## Project Overview
-EVORA is a Family Safety system that connects personal safety, child safety, elderly care, emergency response, and family connection in one place. It helps families stay safe, supported, and connected while respecting privacy, dignity, and independence.
 
----
+EVORA is a family safety and personal protection concept designed to help people feel safer, more supported, and connected.
+
+The project explores an integrated safety ecosystem that brings together personal safety, child safety, elderly care, emergency response, and family connection while respecting privacy, dignity, and independence.
 
 ## Project Objectives
-- Connect different family safety needs in one integrated system.
-- Provide appropriate support for children, adults, older adults, and people with additional care needs.
-- Enable clear communication, care coordination, and emergency response.
-- Balance safety and support with privacy, dignity, and independence.
 
----
+- Connect different family safety needs through one integrated system.
+- Provide suitable safety and support solutions for different age groups.
+- Enable communication, care coordination, and emergency response.
+- Balance safety with privacy, dignity, and independence.
+- Create a user-friendly experience through research-driven UX and UI design.
 
 ## Project Scope
+
 - Personal Safety
 - Child Safety
 - Elderly & Care
 - Emergency Response
 - Family Connection
 
-> **Final Deliverable:** A complete Family Safety ecosystem presented through UX research, personas, empathy maps, affinity mapping, user journeys, user flows, information architecture, key features, and UI/UX design.
+**Final Deliverable:** A complete UX/UI project supported by research, personas, empathy maps, affinity mapping, user journeys, user flows, information architecture, features, and interactive design prototypes.
 
 ---
 
-## Project Plan (5 Weeks)
+## Team Members
 
-### Week 1 — Research & Discovery
-- User Research
-- Competitor Analysis
-- Survey
-- Problem Identification
-- Target Audience
-- Research Insights
+1. **Jana Mohamed Mohamed Rashed** — Team Leader
+2. Roaa Omar Abdelmageed Abdelmageed
+3. Farah Hafni Kamal Sorour
+4. Rodyna Bassem Abdelazim Mohamed
+5. Yara Mahmoud Taha Mohamed
 
-### Week 2 — Define & Organize
-- Personas
-- Empathy Maps
-- Affinity Map
-- HMW Statements
-- User Needs & Pain Points
+## Roles & Responsibilities
+
+### Team Leader — Jana Mohamed Mohamed Rashed
+
+- Coordinating the team and organizing tasks.
+- Following up on project progress.
+- Supporting communication and collaboration.
+- Ensuring that project requirements are completed.
+
+### Shared Team Responsibilities
+
+All five team members contributed equally to the project. The work was divided into five main sections, with every member participating equally in the overall project process.
+
+Shared responsibilities included:
+
+- Research and competitor analysis.
+- UX research and problem definition.
+- Personas, empathy maps, and user journeys.
+- Information architecture and user flows.
+- UI design, prototyping, and documentation.
+
+---
+
+## Team Appreciation
+
+A special thank you to every member of the EVORA team for their dedication, creativity, and continuous effort throughout this project.
+
+Working together as one team made this journey meaningful. Each member contributed valuable ideas, skills, and perspectives, and our collaboration helped us overcome challenges and bring our vision to life.
+
+I am truly proud of what we have achieved together. Every contribution mattered, and this project reflects our shared commitment, teamwork, and passion.
+
+**Great work, team! EVORA is our achievement together.**
+
+---
+
+## Work Plan & Project Timeline
+
+The project follows an initial six-month design journey, from research and user understanding to prototyping, usability testing, and the final presentation.
+
+### Month 1 — Research & Empathize
+- Competitive Analysis
+- 4 Empathy Maps
+- 5 User Personas
+
+### Month 2 — Define & Ideate
+- Brainstorming
+- Affinity Mapping
+- Value Proposition
+
+### Month 3 — Structure & Flow
 - Information Architecture
-
-### Week 3 — User Experience
-- User Journeys
 - User Flows
-- Scenarios
-- Feature Definition
-- System Structure
-- Interaction Planning
+- Storyboarding
 
-### Week 4 — UI Design
-- Wireframes
-- Visual Direction
-- Design System
-- High-Fidelity UI
-- Components & Interactions
-- Responsive Screens
+### Month 4 — Brand & Design System
+- Logo & Branding
+- 133 Design Components
+- Light & Dark Themes
 
-### Week 5 — Prototype & Final Presentation
-- Interactive Prototype
-- Usability Review
-- Final Refinements
-- Case Study
-- Presentation
-- Final Prototype
+### Month 5 — Prototype
+- 356+ Screens (planned scope in the initial timeline)
+- Family Dashboard
+- Interactive Onboarding
+
+### Month 6 — Test & Launch
+- Usability Testing
+- Landing Page
+- Final Demo
+
+**Note:** This timeline represents the initial project plan. The monthly durations may be adjusted to match the actual project schedule and progress.
+
+---
+
+## KPIs — Key Performance Indicators
+
+The project uses the following indicators to evaluate its design progress and quality:
+
+- Completion of planned user research activities.
+- Development of user personas and empathy maps.
+- Completion of user journeys and user flows.
+- Organization of the information architecture.
+- Development of a consistent design system.
+- Completion and review of interactive prototypes.
+- Collection and analysis of usability testing feedback.
+- Implementation of improvements based on user feedback.
+
+---
+
+## Instructor
+
+**Ahmed Abo Zyada**
+
+---
+
+## Project Files
+
+**Figma Design & Interactive Prototype:**
+
+https://www.figma.com/design/TAEmHfZTG6ChbWui3zk7l9/Untitled?m=auto&t=ZWdUXP0QS64HE7HW-6
+
+
+
